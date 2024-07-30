@@ -1,5 +1,3 @@
-# Project Plan
-
 ## 1. User Authentication
 
 ### 1.1 Backend
